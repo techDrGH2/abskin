@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1c2b31;
+  --color-muted: #5c6d74;
+  --color-line: #d5e4e1;
+  --color-mint: #f3faf8;
+  --color-foam: #e7f4f1;
+  --color-teal: #15756f;
+  --color-teal-dark: #0e4f4c;
+  --color-sand: #f7f5f2;
+  --font-sans: var(--font-inter-tight);
+  --font-serif: var(--font-fraunces);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-inter-tight), sans-serif;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+:focus-visible {
+  outline: 2px solid #15756f;
+  outline-offset: 3px;
+}
+
+.prose-clinic p {
+  margin-top: 0.85rem;
+  color: #3d4e55;
+  line-height: 1.75;
+}
+
+.prose-clinic h3 {
+  margin-top: 1.25rem;
+  font-size: 1.15rem;
+  color: #16343a;
+}
+
+.prose-clinic ul {
+  margin-top: 0.75rem;
+  padding-left: 1.15rem;
+  list-style: disc;
+  color: #3d4e55;
+}
+
+.prose-clinic li + li {
+  margin-top: 0.35rem;
+}
+
+.prose-clinic a {
+  color: #0f625d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-wash {
+  background:
+    radial-gradient(900px 420px at 90% -10%, rgba(21, 117, 111, 0.18), transparent 60%),
+    radial-gradient(700px 380px at -10% 80%, rgba(231, 244, 241, 1), transparent 55%),
+    linear-gradient(180deg, #f7fbfa 0%, #ffffff 100%);
+}
+
+.band-dark {
+  background:
+    radial-gradient(600px 240px at 100% 0%, rgba(255, 255, 255, 0.12), transparent 50%),
+    linear-gradient(145deg, #0e4f4c 0%, #14615c 55%, #0c3f3c 100%);
+}
+
+.lift {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(14, 79, 76, 0.1);
+}
+
+.frame {
+  box-shadow:
+    0 0 0 8px rgba(255, 255, 255, 0.7),
+    0 24px 50px rgba(14, 79, 76, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .lift:hover,
+  .group:hover img {
+    transform: none;
+  }
+}
